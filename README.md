@@ -4,8 +4,7 @@ Virtual linux computer with GitHub codespaces.
 ### How to run
 - Fork the repo (or just create codespace using it without a fork)
 - Create a new codespace from the repo
-- move the file `gp-vncsession` to the bin directory using `sudo mv ./gp-vncsession /usr/bin/gp-vncsession`
-- run `gp-vncsession` in the terminal
+- run `./ghcs-lowendvnc` in the terminal
    - Wait for the program to fully finish
    - port `6080` should open which links to noVNC dashboard to access device
 
