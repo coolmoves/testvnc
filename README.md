@@ -22,5 +22,5 @@ wine #your application's path
 ```
 
 ### Credits
-Created by hackermondev
-2-core/Potato version by me, TMFR (TooManyFactoryResets)
+- Created by hackermondev
+- 2-core/Potato version by me, TMFR (TooManyFactoryResets)
